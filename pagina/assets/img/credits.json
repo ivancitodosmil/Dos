@@ -1,0 +1,95 @@
+{
+ "note": "Credits for the photographs in this folder: photos.mjs credits prints the footer block for the ones the pages use.",
+ "photos": [
+  {
+   "file": "photo-f21528754.webp",
+   "files": [
+    "photo-f21528754-500.webp",
+    "photo-f21528754-960.webp",
+    "photo-f21528754.webp"
+   ],
+   "id": "f21528754",
+   "alt": "Expo 2012 Medical Clinic Center",
+   "by": "hyolee2",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Expo_2012_Medical_Clinic_Center.JPG",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f29720593.webp",
+   "files": [
+    "photo-f29720593-500.webp",
+    "photo-f29720593-960.webp",
+    "photo-f29720593.webp"
+   ],
+   "id": "f29720593",
+   "alt": "Children's medical consultation. Buchach",
+   "by": "Бучач-Львів",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Children%27s_medical_consultation._Buchach.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f118631449.webp",
+   "files": [
+    "photo-f118631449-500.webp",
+    "photo-f118631449-960.webp",
+    "photo-f118631449.webp"
+   ],
+   "id": "f118631449",
+   "alt": "Patient lying in bed in intensive care unit of hospital with apparatuses and hemodialysis machine",
+   "by": "Pittigrilli",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Patient_lying_in_bed_in_intensive_care_unit_of_hospital_with_apparatuses_and_hemodialysis_machine.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f27039687.webp",
+   "files": [
+    "photo-f27039687-500.webp",
+    "photo-f27039687-960.webp",
+    "photo-f27039687.webp"
+   ],
+   "id": "f27039687",
+   "alt": "National Library of Israel Service counter IMG 4493",
+   "by": "Deror Avi",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:National_Library_of_Israel_Service_counter_IMG_4493.JPG",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f8756347.webp",
+   "files": [
+    "photo-f8756347-500.webp",
+    "photo-f8756347-960.webp",
+    "photo-f8756347.webp"
+   ],
+   "id": "f8756347",
+   "alt": "RO IS Iasi , University of Medicine and Pharmacy",
+   "by": "Argenna",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:RO_IS_Iasi_,_University_of_Medicine_and_Pharmacy.JPG",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f104554430.webp",
+   "files": [
+    "photo-f104554430-500.webp",
+    "photo-f104554430-960.webp",
+    "photo-f104554430.webp"
+   ],
+   "id": "f104554430",
+   "alt": "Testing in a Medical Lab Laquintinie Hospital Douala",
+   "by": "Happi Raphael",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Testing_in_a_Medical_Lab_Laquintinie_Hospital_Douala.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ]
+}

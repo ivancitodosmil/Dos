@@ -3,137 +3,97 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Laboratorio Académico de Seguridad Web</title>
+    <title>Servicio de Laboratorio · Seguridad de la Información · UTPL</title>
     <style>
+        :root {
+            --tinta: #0f172a;
+            --tinta-2: #334155;
+            --suave: #64748b;
+            --linea: #e2e8f0;
+            --fondo: #f1f5f9;
+            --acento: #2563eb;
+            --acento-osc: #1d4ed8;
+            --peligro-bg: #fee2e2; --peligro-tx: #991b1b;
+            --ok-bg: #dcfce7; --ok-tx: #166534;
+        }
+        * { box-sizing: border-box; }
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            background-color: #f4f6f9;
-            color: #333;
+            background-color: var(--fondo);
+            color: var(--tinta-2);
             margin: 0;
-            padding: 0;
+            line-height: 1.55;
         }
         header {
-            background-color: #1f2937;
-            color: #ffffff;
-            padding: 1.2rem 2rem;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 60%, #1d3a8a 100%);
+            color: #fff;
+            padding: 1.1rem 2rem 1.3rem;
+            box-shadow: 0 2px 10px rgba(15,23,42,0.25);
         }
-        header h1 {
-            margin: 0;
-            font-size: 1.5rem;
+        .marca { font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: #93c5fd; margin-bottom: 0.15rem; }
+        .barra-top { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; }
+        header h1 { margin: 0; font-size: 1.4rem; font-weight: 650; }
+        .estado-pill {
+            display: inline-flex; align-items: center; gap: 0.45rem;
+            background: rgba(22,163,74,0.18); color: #bbf7d0;
+            border: 1px solid rgba(74,222,128,0.4);
+            padding: 0.3rem 0.7rem; border-radius: 9999px; font-size: 0.8rem; font-weight: 600;
         }
-        nav {
-            margin-top: 0.5rem;
-        }
-        nav a {
-            color: #93c5fd;
-            text-decoration: none;
-            margin-right: 1.5rem;
-            font-weight: 500;
-        }
-        nav a:hover {
-            text-decoration: underline;
-        }
-        .container {
-            max-width: 960px;
-            margin: 2rem auto;
-            padding: 0 1rem;
-        }
+        .punto { width: 9px; height: 9px; border-radius: 50%; background: #4ade80; box-shadow: 0 0 0 0 rgba(74,222,128,0.7); animation: latido 1.8s infinite; }
+        @keyframes latido { 0% { box-shadow: 0 0 0 0 rgba(74,222,128,0.6);} 70% { box-shadow: 0 0 0 7px rgba(74,222,128,0);} 100% { box-shadow: 0 0 0 0 rgba(74,222,128,0);} }
+        nav { margin-top: 0.8rem; display: flex; gap: 1.4rem; flex-wrap: wrap; }
+        nav a { color: #cbd5e1; text-decoration: none; font-weight: 500; font-size: 0.95rem; padding-bottom: 2px; border-bottom: 2px solid transparent; }
+        nav a:hover { color: #fff; border-bottom-color: #60a5fa; }
+        .container { max-width: 980px; margin: 2rem auto; padding: 0 1.2rem; }
         .card {
-            background: #ffffff;
-            border-radius: 8px;
-            padding: 1.5rem;
-            margin-bottom: 1.5rem;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.06);
-            border: 1px solid #e5e7eb;
+            background: #fff; border-radius: 12px; padding: 1.6rem 1.7rem;
+            margin-bottom: 1.4rem; box-shadow: 0 1px 3px rgba(15,23,42,0.08);
+            border: 1px solid var(--linea);
         }
-        .badge {
-            display: inline-block;
-            padding: 0.25rem 0.6rem;
-            border-radius: 9999px;
-            font-size: 0.8rem;
-            font-weight: bold;
-            text-transform: uppercase;
-        }
-        .badge-danger {
-            background-color: #fee2e2;
-            color: #991b1b;
-        }
-        .badge-success {
-            background-color: #dcfce7;
-            color: #166534;
-        }
-        pre {
-            background-color: #1e1e1e;
-            color: #d4d4d4;
-            padding: 1rem;
-            border-radius: 6px;
-            overflow-x: auto;
-            font-size: 0.9rem;
-        }
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            margin-top: 1rem;
-        }
-        table, th, td {
-            border: 1px solid #e5e7eb;
-        }
-        th, td {
-            padding: 0.75rem;
-            text-align: left;
-        }
-        th {
-            background-color: #f9fafb;
-        }
-        .btn {
-            display: inline-block;
-            background-color: #2563eb;
-            color: white;
-            padding: 0.5rem 1rem;
-            border-radius: 4px;
-            text-decoration: none;
-            font-weight: 500;
-            border: none;
-            cursor: pointer;
-        }
-        .btn:hover {
-            background-color: #1d4ed8;
-        }
-        .input-group {
-            margin-bottom: 1rem;
-        }
-        .input-group label {
-            display: block;
-            margin-bottom: 0.4rem;
-            font-weight: 600;
-        }
-        .input-group input[type="text"] {
-            width: 100%;
-            padding: 0.5rem;
-            border: 1px solid #d1d5db;
-            border-radius: 4px;
-            box-sizing: border-box;
-        }
-        .alert-error {
-            background-color: #fef2f2;
-            border-left: 4px solid #ef4444;
-            padding: 0.8rem;
-            color: #991b1b;
-            margin-top: 1rem;
-        }
+        .card h2, .card h3 { color: var(--tinta); margin-top: 0; }
+        .badge { display: inline-block; padding: 0.22rem 0.6rem; border-radius: 9999px; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; }
+        .badge-danger { background-color: var(--peligro-bg); color: var(--peligro-tx); }
+        .badge-success { background-color: var(--ok-bg); color: var(--ok-tx); }
+        pre { background-color: #0f172a; color: #e2e8f0; padding: 1rem; border-radius: 8px; overflow-x: auto; font-size: 0.88rem; }
+        code { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; }
+        table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+        table, th, td { border: 1px solid var(--linea); }
+        th, td { padding: 0.7rem 0.75rem; text-align: left; }
+        th { background-color: #f8fafc; color: var(--tinta); }
+        tr:nth-child(even) td { background: #fafbfc; }
+        .btn { display: inline-block; background-color: var(--acento); color: #fff; padding: 0.55rem 1.1rem; border-radius: 7px; text-decoration: none; font-weight: 600; border: none; cursor: pointer; }
+        .btn:hover { background-color: var(--acento-osc); }
+        .input-group { margin-bottom: 1rem; }
+        .input-group label { display: block; margin-bottom: 0.4rem; font-weight: 600; color: var(--tinta); }
+        .input-group input[type="text"] { width: 100%; padding: 0.6rem; border: 1px solid #cbd5e1; border-radius: 7px; }
+        .alert-error { background-color: #fef2f2; border-left: 4px solid #ef4444; padding: 0.8rem; color: #991b1b; margin-top: 1rem; border-radius: 0 7px 7px 0; }
+        .nota-lab { background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 10px; padding: 1rem 1.2rem; color: #1e3a8a; font-size: 0.92rem; }
+        footer { max-width: 980px; margin: 0.5rem auto 2.5rem; padding: 1.2rem; color: var(--suave); font-size: 0.82rem; border-top: 1px solid var(--linea); text-align: center; }
+        footer strong { color: var(--tinta-2); }
     </style>
 </head>
 <body>
     <header>
-        <h1>Laboratorio de Seguridad de la Información</h1>
+        <div class="barra-top">
+            <div>
+                <div class="marca">Universidad Técnica Particular de Loja · Seguridad de la Información</div>
+                <h1>Servicio Web de Laboratorio</h1>
+            </div>
+            <span class="estado-pill"><span class="punto"></span> Servicio en línea</span>
+        </div>
         <nav>
             <a href="/">Inicio</a>
             <a href="/sqli?tipo=vulnerable">Inyección SQL (SQLi)</a>
             <a href="/xss?tipo=vulnerable">Cross-Site Scripting (XSS)</a>
+            <a href="/salud">Estado / Salud</a>
         </nav>
     </header>
     <div class="container">
         {% block content %}{% endblock %}
     </div>
+    <footer>
+        Servicio objetivo de la prueba de disponibilidad (DoS controlado) · Proyecto Bimestral<br>
+        <strong>Iván Patricio González Castro</strong> · <strong>Roberto Alejandro Bustamante Zapata</strong> · <strong>Cristian Miguel Jimenez Robles</strong>
+    </footer>
 </body>
 </html>

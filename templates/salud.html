@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="card" style="text-align:center;">
+    <div style="font-size:2.6rem; line-height:1; margin-bottom:0.4rem;">🟢</div>
+    <h2 style="margin:0.2rem 0;">Servicio operativo</h2>
+    <p style="color:#64748b; margin-top:0.3rem;">El servidor HTTP respondió correctamente a esta solicitud.</p>
+    <p style="margin-top:1rem;"><span class="badge badge-success">HTTP 200 · OK</span></p>
+    <table style="max-width:420px; margin:1.2rem auto 0;">
+        <tr><th>Marca de tiempo del servidor</th><td>{{ hora }}</td></tr>
+        <tr><th>Estado</th><td>Disponible</td></tr>
+    </table>
+    <p style="color:#94a3b8; font-size:0.85rem; margin-top:1.2rem;">
+        Durante un ataque DoS exitoso, esta página deja de cargar o tarda indefinidamente.
+    </p>
+</div>
+{% endblock %}

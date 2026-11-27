@@ -2,30 +2,45 @@
 
 {% block content %}
 <div class="card">
-    <h2>Entorno de Análisis y Seguridad de Aplicaciones Web</h2>
-    <p>Este laboratorio local está diseñado para la materia de <strong>Seguridad de la Información</strong> con el objetivo de estudiar el impacto de la ausencia de validaciones de entrada y contrastar patrones de código vulnerables frente a sus soluciones defensivas según las guías de <strong>OWASP</strong>.</p>
+    <h2>Servicio Web del Laboratorio</h2>
+    <p>Esta aplicación web es el <strong>servicio objetivo</strong> del proyecto bimestral de
+    <strong>Seguridad de la Información</strong>. Sobre ella se realiza una prueba controlada de
+    <strong>Denegación de Servicio (DoS)</strong> para evaluar su <strong>disponibilidad</strong>
+    antes, durante y después del ataque, dentro de una red de laboratorio aislada.</p>
+    <div class="nota-lab">
+        <strong>Entorno:</strong> servicio HTTP servido con Waitress (pool de hilos y límite de
+        conexiones fijos) en <code>127.0.0.1:5000</code>. La fragilidad frente a la saturación de
+        conexiones es, precisamente, la debilidad que se analiza en la prueba.
+    </div>
 </div>
 
 <div class="card">
-    <h3>Módulos de Estudio Disponibles</h3>
+    <h3>Contenido del servicio</h3>
+    <p>Además de ser el objetivo de la prueba de disponibilidad, el sitio incluye dos módulos
+    didácticos de validación de entradas (OWASP), usados como contenido realista de la aplicación:</p>
     <ul>
         <li>
             <strong><a href="/sqli?tipo=vulnerable">Módulo 1: Inyección SQL (SQLi)</a></strong>
-            <p>Demuestra cómo la concatenación de variables en consultas a bases de datos altera la lógica de búsqueda y cómo se mitiga usando <em>Prepared Statements</em>.</p>
+            <p>Contrasta la concatenación directa de variables en consultas frente al uso de
+            <em>consultas parametrizadas</em> (<em>Prepared Statements</em>).</p>
         </li>
         <li>
             <strong><a href="/xss?tipo=vulnerable">Módulo 2: Cross-Site Scripting (XSS)</a></strong>
-            <p>Demuestra la diferencia entre interpretar entradas sin sanear en el navegador vs. aplicar escape contextual de entidades HTML.</p>
+            <p>Contrasta la interpretación de entradas sin sanear en el navegador frente al
+            <em>escape contextual</em> de entidades HTML.</p>
         </li>
     </ul>
 </div>
 
 <div class="card">
-    <h3>Instrucciones de Uso Local</h3>
+    <h3>Cómo se usa en la demostración</h3>
     <ol>
-        <li>Abre cualquiera de los dos módulos desde el menú superior.</li>
-        <li>Selecciona entre el modo <span class="badge badge-danger">Vulnerable</span> y el modo <span class="badge badge-success">Seguro</span>.</li>
-        <li>Observa cómo se construye y procesa la información en el backend.</li>
+        <li>Se verifica que el servicio responde a un <strong>cliente independiente</strong> (navegador y monitor).</li>
+        <li>Se <strong>escanea</strong> el servidor (nmap) para identificar puertos, versión y debilidades de disponibilidad.</li>
+        <li>Se ejecuta el <strong>ataque Slowloris</strong> controlado, con límites de conexiones y de tiempo.</li>
+        <li>Se <strong>mide y valida</strong> el impacto (disponibilidad) y, al detener el ataque, la <strong>recuperación</strong>.</li>
     </ol>
+    <p style="margin-bottom:0;">Los módulos se operan con los botones <span class="badge badge-danger">Vulnerable</span>
+    y <span class="badge badge-success">Seguro</span> para observar el comportamiento del backend.</p>
 </div>
 {% endblock %}

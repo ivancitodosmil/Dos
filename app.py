@@ -1,6 +1,7 @@
 from flask import Flask, render_template, request
 import sqlite3
 import html
+from datetime import datetime
 
 app = Flask(__name__)
 DB_NAME = "lab_seguridad.db"
@@ -31,6 +32,12 @@ def init_db():
 @app.route("/")
 def index():
     return render_template("index.html")
+
+# Endpoint de salud: util para comprobar "a simple vista" si el servicio
+# responde durante la demostracion (verde = operativo).
+@app.route("/salud")
+def salud():
+    return render_template("salud.html", hora=datetime.now().strftime("%Y-%m-%d %H:%M:%S"))
 
 # ==========================================
 # ESCENARIO 1: INYECCIÓN SQL (SQLi)
@@ -99,4 +106,10 @@ if __name__ == "__main__":
     init_db()
     print("Base de datos inicializada correctamente.")
     print("Iniciando servidor de laboratorio local en http://127.0.0.1:5000 ...")
-    app.run(debug=True, host="127.0.0.1", port=5000)
+    print("NOTA: para la prueba DoS usa 'python serve.py' (Waitress). Este servidor de")
+    print("      desarrollo se ejecuta en modo monohilo (threaded=False) para que el")
+    print("      ataque Slowloris tambien lo pueda saturar.")
+    # threaded=False: el servidor atiende una conexion a la vez. Es una
+    # configuracion deliberadamente fragil para la demostracion: asi Slowloris
+    # tambien tumba este servidor de desarrollo, no solo a Waitress.
+    app.run(debug=False, host="127.0.0.1", port=5000, threaded=False)

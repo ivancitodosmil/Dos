@@ -1,0 +1,11 @@
+{
+ "page": "index.html",
+ "url": null,
+ "root": null,
+ "kind": "service",
+ "category": "atencion medica en una clinica",
+ "primary": "Agendar cita",
+ "rounds": 3,
+ "start": "2026-11-27T12:39:48.707Z",
+ "by": "gate.mjs --start"
+}

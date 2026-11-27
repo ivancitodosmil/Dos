@@ -1,0 +1,1941 @@
+{
+ "start": "2026-11-27T12:39:48.707Z",
+ "round": 0,
+ "idle": 1,
+ "errors": 0,
+ "status": "done",
+ "history": [
+  {
+   "at": "2026-11-27T12:49:48.625Z",
+   "mode": "hook",
+   "host": "claude",
+   "status": "fail",
+   "fails": 61,
+   "round": 0,
+   "reused": false,
+   "stopHookActive": false,
+   "decision": "block",
+   "reason": "61 FAILs remain (not a round: the gate has not been run by hand in this build yet):"
+  },
+  {
+   "at": "2026-11-27T13:02:10.448Z",
+   "mode": "hook",
+   "host": "claude",
+   "status": "fail",
+   "fails": 45,
+   "round": 0,
+   "reused": false,
+   "stopHookActive": true,
+   "decision": "block",
+   "reason": "45 FAILs remain (not a round: the gate has not been run by hand in this build yet):"
+  },
+  {
+   "at": "2026-11-27T13:02:33.421Z",
+   "mode": "hook",
+   "host": "claude",
+   "status": "fail",
+   "fails": 45,
+   "round": 0,
+   "reused": true,
+   "stopHookActive": true,
+   "decision": "allow",
+   "reason": "nothing changed since the last block; this stop is allowed once without a round (a question to the user)"
+  },
+  {
+   "at": "2026-11-27T13:04:24.319Z",
+   "mode": "hook",
+   "host": "claude",
+   "status": "fail",
+   "fails": 45,
+   "round": 0,
+   "reused": true,
+   "stopHookActive": false,
+   "decision": "block",
+   "reason": "nothing changed, and 45 FAILs remain (not a round: the gate has not been run by hand in this build yet):"
+  },
+  {
+   "at": "2026-11-27T13:04:46.713Z",
+   "mode": "done",
+   "status": "done",
+   "reason": "El usuario tiene entrega a las 9am y pasó a correr/entregar el proyecto; la página de la clínica se usa tal cual como objetivo funcional del DoS (ya verificada:",
+   "round": 0
+  },
+  {
+   "at": "2026-11-27T13:04:58.114Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": true
+  },
+  {
+   "at": "2026-11-27T13:08:07.871Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-27T13:11:10.816Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-27T13:15:54.798Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-27T13:17:46.741Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-27T13:19:23.500Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-27T13:19:43.891Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-27T13:23:51.335Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-27T13:29:22.005Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": "index.html",
+  "url": null,
+  "root": null,
+  "kind": "service",
+  "category": "atencion medica en una clinica",
+  "primary": "Agendar cita",
+  "rounds": 3,
+  "start": "2026-11-27T12:39:48.707Z",
+  "by": "gate.mjs --start"
+ },
+ "roundKey": "0b1dd454e6af926b:da39a3ee",
+ "roundFree": true,
+ "idleFree": true,
+ "blockKey": "0b1dd454e6af926b:da39a3ee",
+ "fp": "0b1dd454e6af926b",
+ "page": "index.html",
+ "found": {
+  "fails": [
+   {
+    "check": "no-visual",
+    "where": "section#servicios \"Todo lo que tu familia necesita, en un s\"",
+    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "section#servicios \"Todo lo que tu familia necesita, en un s\""
+    ]
+   },
+   {
+    "check": "no-visual",
+    "where": "section#proceso \"Agendar tu cita es muy fácil\"",
+    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "section#proceso \"Agendar tu cita es muy fácil\""
+    ]
+   },
+   {
+    "check": "text-only",
+    "where": "section#contacto \"Agenda tu cita hoy mismo\"",
+    "msg": "the closing section is only text: no picture, icon, mock or effect in it",
+    "fix": "give the section a visual: a photograph that fits, the real icons, or a UI fragment on a ground",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-only"
+    ],
+    "wheres": [
+     "section#contacto \"Agenda tu cita hoy mismo\""
+    ]
+   },
+   {
+    "check": "card-visual",
+    "where": "section#servicios > div.wrap > div.cards \"🩺 Medicina general Consulta, diagnóstic\"",
+    "msg": "6 cards hold only text: no picture, icon, UI fragment or effect in any of them",
+    "fix": "give the cards a visual: an inset panel with a UI fragment, a photograph or real icons",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "card-visual"
+    ],
+    "wheres": [
+     "section#servicios > div.wrap > div.cards \"🩺 Medicina general Consulta, diagnóstic\""
+    ]
+   },
+   {
+    "check": "card-visual",
+    "where": "section#proceso > div.wrap > div.steps \"1 Agenda Elige la especialidad y el hora\"",
+    "msg": "3 cards hold only text: no picture, icon, UI fragment or effect in any of them",
+    "fix": "give the cards a visual: an inset panel with a UI fragment, a photograph or real icons",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "card-visual"
+    ],
+    "wheres": [
+     "section#proceso > div.wrap > div.steps \"1 Agenda Elige la especialidad y el hora\""
+    ]
+   },
+   {
+    "check": "copy-headline",
+    "where": "section.hero > div.wrap.hero-in > div.hero-box > h1 \"Tu salud, en las mejores manos\"",
+    "msg": "\"Tu salud, en las mejores manos\" does not name what is sold (atencion medica en una clinica, atencion, medica, una, from flags); only the line under it does",
+    "fix": "put the category noun in the h1 (and who it is for, or where), in 2 to 8 words",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "copy-headline"
+    ],
+    "wheres": [
+     "section.hero > div.wrap.hero-in > div.hero-box > h1 \"Tu salud, en las mejores manos\""
+    ]
+   },
+   {
+    "check": "copy-headings",
+    "where": "section#servicios > div.wrap > div.sec-head > h2 \"Todo lo que tu familia necesita, en un s\"",
+    "msg": "\"Todo lo que tu familia necesita, en un solo lugar\" names no product, part, place or section (4 headings like it; at most one brand line per page) (and 3 more like it: \"Agendar tu cita es muy f\", \"Laboratorio propio y res\", \"Agenda tu cita hoy mismo\")",
+    "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "copy-headings"
+    ],
+    "wheres": [
+     "section#servicios > div.wrap > div.sec-head > h2 \"Todo lo que tu familia necesita, en un s\""
+    ]
+   },
+   {
+    "check": "contrast",
+    "where": "section.hero > div.wrap.hero-in > div.hero-box > span.eyebrow \"CLÍNICA VIDA · LOJA\"",
+    "msg": "body text over a picture reads at 3.1:1 at its worst tenth (needs 4.5:1), on a busy ground (and 4 more like it: \"Atención médica cercana \", \"Ver servicios\", \"años de experiencia\", \"pacientes atendidos\")",
+    "fix": "put the text on a calm part of the picture, or on a solid panel",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "contrast"
+    ],
+    "wheres": [
+     "section.hero > div.wrap.hero-in > div.hero-box > span.eyebrow \"CLÍNICA VIDA · LOJA\""
+    ]
+   },
+   {
+    "check": "text-contrast",
+    "where": "section#servicios > div.wrap > div.sec-head > p \"Un equipo de especialistas y tecnología \"",
+    "msg": "body text in #6b6a67 on #eeecea reads 4.59:1 (needs 7:1)",
+    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-contrast"
+    ],
+    "wheres": [
+     "section#servicios > div.wrap > div.sec-head > p \"Un equipo de especialistas y tecnología \""
+    ]
+   },
+   {
+    "check": "text-contrast",
+    "where": "div.wrap > div.cards > div.card.reveal:nth-of-type(2) > p \"Control del niño sano, vacunas y atenció\"",
+    "msg": "body text in #6b6a67 on #fbfaf9 reads 5.19:1 (needs 7:1); 3 like it, like \"Elige la especialidad \", \"Recibes tus resultados\"",
+    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-contrast"
+    ],
+    "wheres": [
+     "div.wrap > div.cards > div.card.reveal:nth-of-type(2) > p \"Control del niño sano, vacunas y atenció\""
+    ]
+   },
+   {
+    "check": "text-contrast",
+    "where": "section#nosotros > div.wrap.split > div.reveal.in:nth-of-type(2) > span.eyebrow \"NOSOTROS\"",
+    "msg": "a caption, label or muted line in #5c6b54 on #e4e1dd reads 4.37:1 (needs 4.5:1); 3 like it, like \"TECNOLOGÍA\", \"CONTACTO\"",
+    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-contrast"
+    ],
+    "wheres": [
+     "section#nosotros > div.wrap.split > div.reveal.in:nth-of-type(2) > span.eyebrow \"NOSOTROS\""
+    ]
+   },
+   {
+    "check": "text-contrast",
+    "where": "section#nosotros > div.wrap.split > div.reveal.in:nth-of-type(2) > p \"En Clínica Vida combinamos un trato huma\"",
+    "msg": "body text in #6b6a67 on #e4e1dd reads 4.15:1 (needs 7:1); 2 like it, like \"Contamos con laborator\"",
+    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-contrast"
+    ],
+    "wheres": [
+     "section#nosotros > div.wrap.split > div.reveal.in:nth-of-type(2) > p \"En Clínica Vida combinamos un trato huma\""
+    ]
+   },
+   {
+    "check": "text-contrast",
+    "where": "section#contacto > div.cta > p:nth-of-type(1) \"Escríbenos o acércate a la clínica. Esta\"",
+    "msg": "a caption, label or muted line in #6b6a67 on #e4e1dd reads 4.15:1 (needs 4.5:1); 2 like it, like \"Sector La Pradera, Loj\"",
+    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-contrast"
+    ],
+    "wheres": [
+     "section#contacto > div.cta > p:nth-of-type(1) \"Escríbenos o acércate a la clínica. Esta\""
+    ]
+   },
+   {
+    "check": "text-contrast",
+    "where": "section#contacto > div.cta > div.hero-actions > a.btn.btn-ghost \"Cómo llegar\"",
+    "msg": "a caption, label or muted line in #ffffff on #e4e1dd reads 1.3:1 (needs 4.5:1)",
+    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-contrast"
+    ],
+    "wheres": [
+     "section#contacto > div.cta > div.hero-actions > a.btn.btn-ghost \"Cómo llegar\""
+    ]
+   },
+   {
+    "check": "links",
+    "where": "header.nav > div.wrap.nav-in > a.logo \"✚ Clínica Vida\"",
+    "msg": "\"✚ Clínica Vida\" goes to \"#\", nowhere",
+    "fix": "point every link at a real section, page or file",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "links"
+    ],
+    "wheres": [
+     "header.nav > div.wrap.nav-in > a.logo \"✚ Clínica Vida\""
+    ]
+   },
+   {
+    "check": "links",
+    "where": "section#contacto > div.cta > div.hero-actions > a.btn.btn-ghost \"Cómo llegar\"",
+    "msg": "\"Cómo llegar\" goes to \"#\", nowhere",
+    "fix": "point every link at a real section, page or file",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "links"
+    ],
+    "wheres": [
+     "section#contacto > div.cta > div.hero-actions > a.btn.btn-ghost \"Cómo llegar\""
+    ]
+   },
+   {
+    "check": "section-tile",
+    "where": "section#proceso \"Agendar tu cita es muy fácil\"",
+    "msg": "the section is 563px tall (0.63 screens at 1440x900), shorter than the screen: its tile (the screen from its top) shows 494px of it and 337px of the next section, its heading \"Laboratorio propio y resultado\" on screen",
+    "fix": "set every section after the hero to one screen or two (height: calc(var(--h,1) * 100vh)) and fit its content above --padb",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-tile"
+    ],
+    "wheres": [
+     "section#proceso \"Agendar tu cita es muy fácil\""
+    ]
+   },
+   {
+    "check": "focus-visible",
+    "where": "section#contacto > div.cta > div.hero-actions > a.btn:nth-of-type(1) \"Escribir a citas\"",
+    "msg": "Tab stop 9, a \"Escribir a citas\": the focus lands on something you cannot see",
+    "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "focus-visible"
+    ],
+    "wheres": [
+     "section#contacto > div.cta > div.hero-actions > a.btn:nth-of-type(1) \"Escribir a citas\""
+    ]
+   },
+   {
+    "check": "hero-enter",
+    "where": "section.hero",
+    "msg": "the hero does not enter on load: no data-enter on the hero and no head line setting html.m-enter (motion.md, The hero's entrance)",
+    "fix": "put data-enter on the hero <section> and keep the head line from starter.html that sets html.m-enter",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "hero-enter"
+    ],
+    "wheres": [
+     "section.hero"
+    ]
+   },
+   {
+    "check": "moment-none",
+    "where": "(the page)",
+    "msg": "a service page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+    "fix": "deal one (moments.mjs pick --page service --photo) and mount it in its own section",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "moment-none"
+    ],
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "hero-screen",
+    "where": "section.hero \"Clínica Vida · Loja Tu salud, en las mej\"",
+    "msg": "the hero ends at 969px on a 900px screen, 69px below the fold: it ends at the fold, 1px either way (SR-1)",
+    "fix": "make the hero exactly one screen (height: 100svh, its content fitted inside), never taller or shorter",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "hero-screen"
+    ],
+    "wheres": [
+     "section.hero \"Clínica Vida · Loja Tu salud, en las mej\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "section.band \"+15Años de servicio 25Especialistas 30k+\"",
+    "msg": "the section is 268px tall (0.3 screens), 632px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+    "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "section.band \"+15Años de servicio 25Especialistas 30k+\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "footer \"✚ Clínica Vida Atención médica cercana y\"",
+    "msg": "the section is 344px tall (0.4 screens), 556px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+    "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "footer \"✚ Clínica Vida Atención médica cercana y\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "section#nosotros \"Nosotros Cuidamos de las familias de Loj\"",
+    "msg": "the section is 557px tall (0.6 screens), 343px short of one screen (900px): every section after the hero is one screen or two, 2px either way (and 4 more like it: \"Tecnología Laboratorio p\", \"Contacto Agenda tu cita \", \"Cómo atendemos Agendar t\") (SR-2)",
+    "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "section#nosotros \"Nosotros Cuidamos de las familias de Loj\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "section.alt:nth-of-type(6) \"Tecnología Laboratorio propio y resultad\"",
+    "msg": "the section starts at 3234px, 366px above the screen grid (4 x 900px): sections start on whole screens (SR-2)",
+    "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "section.alt:nth-of-type(6) \"Tecnología Laboratorio propio y resultad\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "section#contacto \"Contacto Agenda tu cita hoy mismo Escríb\"",
+    "msg": "the section starts at 3791px, 191px below the screen grid (4 x 900px): sections start on whole screens (and 5 more like it: \"✚ Clínica Vida Atención \", \"Clínica Vida · Loja Tu s\", \"Servicios Todo lo que tu\") (SR-2)",
+    "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "section#contacto \"Contacto Agenda tu cita hoy mismo Escríb\""
+    ]
+   },
+   {
+    "check": "section-air",
+    "where": "section.band \"+15Años de servicio 25Especialistas 30k+\"",
+    "msg": "the content fills 30.4% of the section's height (82 of 268px): 55% or more (40% WARN) (SR-3)",
+    "fix": "fill the section to 55%: more content, a picture or a background layer, or merge it into the section above as its last block",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-air"
+    ],
+    "wheres": [
+     "section.band \"+15Años de servicio 25Especialistas 30k+\""
+    ]
+   },
+   {
+    "check": "one-section",
+    "where": "section.alt:nth-of-type(6) > div.wrap.split > div.reveal.in:nth-of-type(1) > h2 \"Laboratorio propio y resultados confiabl\"",
+    "msg": "the screen at scroll 2700px (stride 3) shows 366px of section 6 and the heading of section 6 whole and the content of 2 sections, over 24px each beside section 5: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+    "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-section"
+    ],
+    "wheres": [
+     "section.alt:nth-of-type(6) > div.wrap.split > div.reveal.in:nth-of-type(1) > h2 \"Laboratorio propio y resultados confiabl\""
+    ]
+   },
+   {
+    "check": "one-section",
+    "where": "section#contacto > div.cta > h2 \"Agenda tu cita hoy mismo\"",
+    "msg": "the screen at scroll 3234px (the top of section 6) shows 343px of section 7 and the heading of section 7 whole and the content of 2 sections, over 24px each beside section 6: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+    "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-section"
+    ],
+    "wheres": [
+     "section#contacto > div.cta > h2 \"Agenda tu cita hoy mismo\""
+    ]
+   },
+   {
+    "check": "one-heading",
+    "where": "div.wrap > div.stats > div:nth-of-type(1) > b \"+15\"",
+    "msg": "headings of two sections show whole on one screen at 23 of 76 scroll positions (30.3%; at scroll 1650, 1700, 1750, 1800px), here with \"Cuidamos de las familias de Loja\": at most 3% on a desktop (SR-5)",
+    "fix": "make the sections one screen tall so their headings sit a screen apart and two never share one",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-heading"
+    ],
+    "wheres": [
+     "div.wrap > div.stats > div:nth-of-type(1) > b \"+15\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "section.hero \"Clínica Vida · Loja Tu salud, en las mej\"",
+    "msg": "the content of section 1 runs 420px from the left and 420px from the right: the page's container starts at 160px; the margin is 64-120px at 1440px (one container, equal margins, 2px either way) (SR-6)",
+    "fix": "use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "section.hero \"Clínica Vida · Loja Tu salud, en las mej\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "header.nav \"✚ Clínica Vida Servicios Nosotros Cómo a\"",
+    "msg": "the nav's content runs 160px from the left and 160px from the right: the margin is 64-120px at 1440px (one container, equal margins, 2px either way) (and 8 more like it: \"Servicios Todo lo que tu\", \"Nosotros Cuidamos de las\", \"+15Años de servicio 25Es\") (SR-6)",
+    "fix": "use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "header.nav \"✚ Clínica Vida Servicios Nosotros Cómo a\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "section#servicios \"Servicios Todo lo que tu familia necesit\"",
+    "msg": "a <section> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (and 9 more like it: \"Nosotros Cuidamos de las\", \"+15Años de servicio 25Es\", \"Cómo atendemos Agendar t\") (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "section#servicios \"Servicios Todo lo que tu familia necesit\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "section#nosotros > div.wrap.split > div.reveal.in:nth-of-type(2) > h2 \"Cuidamos de las familias de Loja desde 2\"",
+    "msg": "2 text blocks start on a left line at x 748, 588px from the container's left: text starts on the container's left, or on one split line (x 637, 732, 827) (also \"En Clínica Vida combinamos un tr\") (SR-6)",
+    "fix": "start the text on the container's left, or on the one split line every split shares",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "section#nosotros > div.wrap.split > div.reveal.in:nth-of-type(2) > h2 \"Cuidamos de las familias de Loja desde 2\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "section#contacto > div.cta > h2 \"Agenda tu cita hoy mismo\"",
+    "msg": "\"Agenda tu cita hoy mismo\" is set centred across 1008px, over half the 1120px container: text that wide is set left (and 4 more like it: \"Escríbenos o acércate a \", \"Sector La Pradera, Loja \", \"Agendar tu cita es muy f\") (SR-6)",
+    "fix": "set the text left (text-align: start)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "section#contacto > div.cta > h2 \"Agenda tu cita hoy mismo\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "footer > div.wrap > div.foot-bottom \"© 2026 Clínica Vida · Loja, Ecuador Siti\"",
+    "msg": "a box over half the container wide runs 184-1256px, not on the container's lines at 160-1280px (SR-6)",
+    "fix": "run the picture or box from the container's left line to its right line, or put it in a row or a split",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "footer > div.wrap > div.foot-bottom \"© 2026 Clínica Vida · Loja, Ecuador Siti\""
+    ]
+   },
+   {
+    "check": "row-lines",
+    "where": "section.hero > div.wrap.hero-in > div.hero-box > div.hero-fact \"+15años de experiencia 12especialidades \"",
+    "msg": "a row of 3 items: its last item ends at 865px, the container's right line at 1020px (2px either way) (SR-7)",
+    "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "row-lines"
+    ],
+    "wheres": [
+     "section.hero > div.wrap.hero-in > div.hero-box > div.hero-fact \"+15años de experiencia 12especialidades \""
+    ]
+   },
+   {
+    "check": "row-lines",
+    "where": "section#servicios > div.wrap > div.cards \"🩺Medicina generalConsulta, diagnóstico \"",
+    "msg": "a row of 3 items: its first item starts at 184px, the container's left line at 160px; its last item ends at 1256px, the container's right line at 1280px (2px either way) (SR-7)",
+    "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "row-lines"
+    ],
+    "wheres": [
+     "section#servicios > div.wrap > div.cards \"🩺Medicina generalConsulta, diagnóstico \""
+    ]
+   },
+   {
+    "check": "row-lines",
+    "where": "section#proceso > div.wrap > div.steps \"1AgendaElige la especialidad y el horari\"",
+    "msg": "a row of 3 items: its first item starts at 184px, the container's left line at 160px; its last item ends at 1256px, the container's right line at 1280px (2px either way) (and 1 more like it: \"✚ Clínica Vida Atención \") (SR-7)",
+    "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "row-lines"
+    ],
+    "wheres": [
+     "section#proceso > div.wrap > div.steps \"1AgendaElige la especialidad y el horari\""
+    ]
+   },
+   {
+    "check": "split-pair",
+    "where": "section.alt:nth-of-type(6) > div.wrap.split \"Tecnología Laboratorio propio y resultad\"",
+    "msg": "the two columns of the split start 25px apart at the top (centred on each other): a split's columns are top-aligned, 8px either way (SR-8)",
+    "fix": "top-align both columns of the split (align-items: start)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "split-pair"
+    ],
+    "wheres": [
+     "section.alt:nth-of-type(6) > div.wrap.split \"Tecnología Laboratorio propio y resultad\""
+    ]
+   },
+   {
+    "check": "split-pair",
+    "where": "section#nosotros > div.wrap.split \"Nosotros Cuidamos de las familias de Loj\"",
+    "msg": "the split's left column starts with a picture or a box, not text: text left, the visual right, on every split (SR-8)",
+    "fix": "put the text in the left column and the visual in the right, on every split",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "split-pair"
+    ],
+    "wheres": [
+     "section#nosotros > div.wrap.split \"Nosotros Cuidamos de las familias de Loj\""
+    ]
+   },
+   {
+    "check": "hero-fill",
+    "where": "section#servicios \"Todo lo que tu familia necesita, en un s\"",
+    "msg": "the next section shows on the first screen: it starts at 802px on a 844px screen (the hero ends at 802px)",
+    "fix": "let the hero fill the first screen alone (min-height: 100svh, less above it): nothing of the next section on load",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "hero-fill"
+    ],
+    "wheres": [
+     "section#servicios \"Todo lo que tu familia necesita, en un s\""
+    ]
+   },
+   {
+    "check": "no-visual",
+    "where": "section.band \"+15 Años de servicio 25 Especialistas 30\"",
+    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "section.band \"+15 Años de servicio 25 Especialistas 30\""
+    ]
+   },
+   {
+    "check": "heading-scale",
+    "where": "div.wrap > div.stats > div:nth-of-type(1) > b \"+15\"",
+    "msg": "the figure \"+15\" is set at 41.6px, larger than the h1 (36.8px) (and 1 more like it: \"25\")",
+    "fix": "set figures below the h1: a stat reads as data, not as the headline",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "heading-scale"
+    ],
+    "wheres": [
+     "div.wrap > div.stats > div:nth-of-type(1) > b \"+15\""
+    ]
+   },
+   {
+    "check": "contrast",
+    "where": "section.hero > div.wrap.hero-in > div.hero-box > p \"Atención médica cercana y profesional pa\"",
+    "msg": "body text over a picture reads at 1.6:1 at its worst tenth (needs 4.5:1), on a busy ground (and 2 more like it: \"Ver servicios\", \"especialidades\")",
+    "fix": "put the text on a calm part of the picture, or on a solid panel",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "contrast"
+    ],
+    "wheres": [
+     "section.hero > div.wrap.hero-in > div.hero-box > p \"Atención médica cercana y profesional pa\""
+    ]
+   }
+  ],
+  "warns": [
+   {
+    "check": "nav",
+    "where": "header.nav > div.wrap.nav-in > a.logo \"✚ Clínica Vida\"",
+    "msg": "the nav is lopsided: its first item starts 8px inside the content's edge (184px), while its last ends on the other edge",
+    "fix": "start the nav's first item and end its last on the content's two edges",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-headings",
+    "where": "div.wrap > div.cards > div.card.reveal:nth-of-type(1) > h3 \"Medicina general\"",
+    "msg": "the card title \"Medicina general\" names no product, part, place or section (2 card titles like it) (and 1 more like it: \"Laboratorio clínico\")",
+    "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-buttons",
+    "where": "header.nav > div.wrap.nav-in > div.nav-cta > a.btn \"Agendar cita\"",
+    "msg": "\"Agendar cita\" does not start with a verb (book, buy, try, start, get, see...) (and 3 more like it: \"Ver servicios\", \"Escribir a citas\", \"Cómo llegar\")",
+    "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-actions",
+    "where": "(the page)",
+    "msg": "the main action \"Agendar cita\" does not read word for word the same in the closing section",
+    "fix": "few actions, one wording: at most 2 in the hero, the main action word for word in nav, hero and close",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "heading-scale",
+    "where": "div.wrap > div.stats > div:nth-of-type(1) > b \"+15\"",
+    "msg": "figures in 2 sizes, 27, 42px (\"+15\" at 27.2px, \"+15\" at 41.6px)",
+    "fix": "set the page's figures (stats, measures, prices) in one or two sizes",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "body-size",
+    "where": "div.wrap > div.cards > div.card.reveal:nth-of-type(2) > p \"Control del niño sano, vacunas y atenció\"",
+    "msg": "3 of 6 paragraphs of running text are set under 16px (15.4px)",
+    "fix": "set running text at 16px or more",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "busy-ground",
+    "where": "section.hero > div.wrap.hero-in > div.hero-box > h1 \"Tu salud, en las mejores manos\"",
+    "msg": "text over a detailed part of a picture (its ground changes by 1.5 L* from one pixel to the next under the words) (and 2 more like it: \"+15\", \"30k+\")",
+    "fix": "move the text to a calm part of the picture, or put it on a panel",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section.hero / section#servicios",
+    "msg": "93px between these sections, -47% against the median 176px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "nav#menu > a:nth-of-type(1) \"Servicios\"",
+    "msg": "\"Servicios\" opens a section headed \"Todo lo que tu familia necesita, en un solo lugar\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "nav#menu > a:nth-of-type(2) \"Nosotros\"",
+    "msg": "\"Nosotros\" opens a section headed \"Cuidamos de las familias de Loja desde 2009\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "nav#menu > a:nth-of-type(3) \"Cómo atendemos\"",
+    "msg": "\"Cómo atendemos\" opens a section headed \"Agendar tu cita es muy fácil\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "nav#menu > a:nth-of-type(4) \"Contacto\"",
+    "msg": "\"Contacto\" opens a section headed \"Agenda tu cita hoy mismo\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-current",
+    "where": "header.nav",
+    "msg": "the nav stays on screen with 4 links to the page's sections, but never marks the one you are in (no link changes as the page scrolls)",
+    "fix": "mark the link of the section on screen (a colour, a weight or a line under it) as the visitor scrolls",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "button-contrast",
+    "where": "div.wrap.hero-in > div.hero-box > div.hero-actions > a.btn:nth-of-type(1) \"Agendar cita\"",
+    "msg": "the button \"Agendar cita\" (#5c6b54) stands only 1.23:1 off the ground around it: it reads as part of the ground, or as switched off",
+    "fix": "give the button a fill that stands at least 1.5:1 off what is around it, or an outline in the ink",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "one-screen",
+    "where": "section#proceso \"Agendar tu cita es muy fácil\"",
+    "msg": "2 sections are shorter than the screen, so the next one's heading or picture shows with them: \"Agendar tu cita es muy fácil\" is 563px of the 831px under the nav, and \"Laboratorio propio y resultado\" shows below it (\"Laboratorio propio y\")",
+    "fix": "give each section the screen (min-height: 100svh less the nav, its content centred), or join two short ones into one",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "heading-order",
+    "where": "div.wrap > div.foot-grid:nth-of-type(1) > div:nth-of-type(2) > h4 \"Servicios\"",
+    "msg": "\"Servicios\" is an h4 after an h2: a level is skipped (in the header or footer)",
+    "fix": "step down one level at a time (h1, h2, h3): change the tag, not the look; a footer's column heads are h3",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "skip-link",
+    "where": "header.nav > div.wrap.nav-in > a.logo \"✚ Clínica Vida\"",
+    "msg": "the first Tab stop is \"✚ Clínica Vida\", not a skip link: a keyboard user tabs through the whole nav on every visit",
+    "fix": "add the starter's skip link as the header's first child: <a class=\"skip-link\" href=\"#top\">Skip to content</a>",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "share-meta",
+    "where": "head",
+    "msg": "the head lacks og:title, og:description, og:image, twitter:card, an icon, theme-color: a shared link shows no picture or title of its own",
+    "fix": "copy the head block of starter.html: og tags, twitter:card, the icon and theme-color (references/system.md, Head)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "action-repeat",
+    "where": "header.nav > div.wrap.nav-in > div.nav-cta > a.btn \"agendar cita\"",
+    "msg": "\"agendar cita\" shows 2 times on the first screen at 1440px (nav, hero): the nav's button and the hero's; nothing else on the screen may repeat it",
+    "fix": "show the action once a screen besides the nav's button: the hero's, the close's or the phone bar's, never all at once",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "header.nav > div.wrap.nav-in > a.logo \"✚ Clínica Vida\"",
+    "msg": "a 141x30px tap target: under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "button#burger \"☰\"",
+    "msg": "a 22x32px tap target: under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390,
+     320
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "div.wrap > div.foot-grid > div:nth-of-type(2) > a:nth-of-type(1) \"Medicina general\"",
+    "msg": "a 342x24px tap target (and 7 more like it on this screen): under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390,
+     320
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "cta",
+    "where": "section#servicios \"Todo lo que tu familia necesita, en un s\"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section.alt:nth-of-type(6) / section#contacto",
+    "msg": "237px between these sections, +28% against the median 185px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#contacto / footer",
+    "msg": "235px between these sections, +27% against the median 185px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-family",
+    "where": "header.nav",
+    "msg": "the nav's links and actions use 2 type families (Schibsted Grotesk, Arial)",
+    "fix": "keep one nav on every screen: the same bar, fill, links and type",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "orphan",
+    "where": "section#contacto > div.cta > p:nth-of-type(2) \"Sector La Pradera, Loja · Lun a Sáb, 08:\"",
+    "msg": "its last line holds only \"08:00–19:00\"",
+    "fix": "rebalance the text (text-wrap: pretty, or a shorter line) so the last line holds more than one short word",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "grounds",
+    "where": "section.band \"+15 Años de servicio 25 Especialistas 30\"",
+    "msg": "4 flat grounds across the page (#eeecea section x4, #fbfaf9 band x9, #e4e1dd section x3, #333231 section x2): three at most (the base, a surface, an inverse)",
+    "fix": "three flat grounds at most (the base, one surface, one inverse): lay the other bands on one of them",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-stat-strip",
+    "msg": "stat strip x1",
+    "fix": "a strip only of figures the brief gives (a price, hours, a count); otherwise put each number in the sentence it proves, or leave it out (references/copy-tells.md)",
+    "widths": [],
+    "from": "copy",
+    "where": "copy x1: \"+15 / 25 / 98%\"",
+    "exact": false
+   },
+   {
+    "check": "copy-eyebrows",
+    "msg": "6 eyebrow or kicker labels",
+    "fix": "one or two a page; a heading that names the thing needs no label over it (references/copy-tells.md)",
+    "widths": [],
+    "from": "copy",
+    "where": "(the copy)",
+    "exact": false
+   }
+  ],
+  "crashed": [],
+  "seconds": {
+   "consistency": 115,
+   "layout": 14
+  }
+ },
+ "open": [
+  {
+   "check": "no-visual",
+   "where": "section#servicios \"Todo lo que tu familia necesita, en un s\"",
+   "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "section#servicios \"Todo lo que tu familia necesita, en un s\""
+   ]
+  },
+  {
+   "check": "no-visual",
+   "where": "section#proceso \"Agendar tu cita es muy fácil\"",
+   "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "section#proceso \"Agendar tu cita es muy fácil\""
+   ]
+  },
+  {
+   "check": "text-only",
+   "where": "section#contacto \"Agenda tu cita hoy mismo\"",
+   "msg": "the closing section is only text: no picture, icon, mock or effect in it",
+   "fix": "give the section a visual: a photograph that fits, the real icons, or a UI fragment on a ground",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-only"
+   ],
+   "wheres": [
+    "section#contacto \"Agenda tu cita hoy mismo\""
+   ]
+  },
+  {
+   "check": "card-visual",
+   "where": "section#servicios > div.wrap > div.cards \"🩺 Medicina general Consulta, diagnóstic\"",
+   "msg": "6 cards hold only text: no picture, icon, UI fragment or effect in any of them",
+   "fix": "give the cards a visual: an inset panel with a UI fragment, a photograph or real icons",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "card-visual"
+   ],
+   "wheres": [
+    "section#servicios > div.wrap > div.cards \"🩺 Medicina general Consulta, diagnóstic\""
+   ]
+  },
+  {
+   "check": "card-visual",
+   "where": "section#proceso > div.wrap > div.steps \"1 Agenda Elige la especialidad y el hora\"",
+   "msg": "3 cards hold only text: no picture, icon, UI fragment or effect in any of them",
+   "fix": "give the cards a visual: an inset panel with a UI fragment, a photograph or real icons",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "card-visual"
+   ],
+   "wheres": [
+    "section#proceso > div.wrap > div.steps \"1 Agenda Elige la especialidad y el hora\""
+   ]
+  },
+  {
+   "check": "copy-headline",
+   "where": "section.hero > div.wrap.hero-in > div.hero-box > h1 \"Tu salud, en las mejores manos\"",
+   "msg": "\"Tu salud, en las mejores manos\" does not name what is sold (atencion medica en una clinica, atencion, medica, una, from flags); only the line under it does",
+   "fix": "put the category noun in the h1 (and who it is for, or where), in 2 to 8 words",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "copy-headline"
+   ],
+   "wheres": [
+    "section.hero > div.wrap.hero-in > div.hero-box > h1 \"Tu salud, en las mejores manos\""
+   ]
+  },
+  {
+   "check": "copy-headings",
+   "where": "section#servicios > div.wrap > div.sec-head > h2 \"Todo lo que tu familia necesita, en un s\"",
+   "msg": "\"Todo lo que tu familia necesita, en un solo lugar\" names no product, part, place or section (4 headings like it; at most one brand line per page) (and 3 more like it: \"Agendar tu cita es muy f\", \"Laboratorio propio y res\", \"Agenda tu cita hoy mismo\")",
+   "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "copy-headings"
+   ],
+   "wheres": [
+    "section#servicios > div.wrap > div.sec-head > h2 \"Todo lo que tu familia necesita, en un s\""
+   ]
+  },
+  {
+   "check": "contrast",
+   "where": "section.hero > div.wrap.hero-in > div.hero-box > span.eyebrow \"CLÍNICA VIDA · LOJA\"",
+   "msg": "body text over a picture reads at 3.1:1 at its worst tenth (needs 4.5:1), on a busy ground (and 4 more like it: \"Atención médica cercana \", \"Ver servicios\", \"años de experiencia\", \"pacientes atendidos\")",
+   "fix": "put the text on a calm part of the picture, or on a solid panel",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "contrast"
+   ],
+   "wheres": [
+    "section.hero > div.wrap.hero-in > div.hero-box > span.eyebrow \"CLÍNICA VIDA · LOJA\""
+   ]
+  },
+  {
+   "check": "text-contrast",
+   "where": "section#servicios > div.wrap > div.sec-head > p \"Un equipo de especialistas y tecnología \"",
+   "msg": "body text in #6b6a67 on #eeecea reads 4.59:1 (needs 7:1)",
+   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-contrast"
+   ],
+   "wheres": [
+    "section#servicios > div.wrap > div.sec-head > p \"Un equipo de especialistas y tecnología \""
+   ]
+  },
+  {
+   "check": "text-contrast",
+   "where": "div.wrap > div.cards > div.card.reveal:nth-of-type(2) > p \"Control del niño sano, vacunas y atenció\"",
+   "msg": "body text in #6b6a67 on #fbfaf9 reads 5.19:1 (needs 7:1); 3 like it, like \"Elige la especialidad \", \"Recibes tus resultados\"",
+   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-contrast"
+   ],
+   "wheres": [
+    "div.wrap > div.cards > div.card.reveal:nth-of-type(2) > p \"Control del niño sano, vacunas y atenció\""
+   ]
+  },
+  {
+   "check": "text-contrast",
+   "where": "section#nosotros > div.wrap.split > div.reveal.in:nth-of-type(2) > span.eyebrow \"NOSOTROS\"",
+   "msg": "a caption, label or muted line in #5c6b54 on #e4e1dd reads 4.37:1 (needs 4.5:1); 3 like it, like \"TECNOLOGÍA\", \"CONTACTO\"",
+   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-contrast"
+   ],
+   "wheres": [
+    "section#nosotros > div.wrap.split > div.reveal.in:nth-of-type(2) > span.eyebrow \"NOSOTROS\""
+   ]
+  },
+  {
+   "check": "text-contrast",
+   "where": "section#nosotros > div.wrap.split > div.reveal.in:nth-of-type(2) > p \"En Clínica Vida combinamos un trato huma\"",
+   "msg": "body text in #6b6a67 on #e4e1dd reads 4.15:1 (needs 7:1); 2 like it, like \"Contamos con laborator\"",
+   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-contrast"
+   ],
+   "wheres": [
+    "section#nosotros > div.wrap.split > div.reveal.in:nth-of-type(2) > p \"En Clínica Vida combinamos un trato huma\""
+   ]
+  },
+  {
+   "check": "text-contrast",
+   "where": "section#contacto > div.cta > p:nth-of-type(1) \"Escríbenos o acércate a la clínica. Esta\"",
+   "msg": "a caption, label or muted line in #6b6a67 on #e4e1dd reads 4.15:1 (needs 4.5:1); 2 like it, like \"Sector La Pradera, Loj\"",
+   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-contrast"
+   ],
+   "wheres": [
+    "section#contacto > div.cta > p:nth-of-type(1) \"Escríbenos o acércate a la clínica. Esta\""
+   ]
+  },
+  {
+   "check": "text-contrast",
+   "where": "section#contacto > div.cta > div.hero-actions > a.btn.btn-ghost \"Cómo llegar\"",
+   "msg": "a caption, label or muted line in #ffffff on #e4e1dd reads 1.3:1 (needs 4.5:1)",
+   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-contrast"
+   ],
+   "wheres": [
+    "section#contacto > div.cta > div.hero-actions > a.btn.btn-ghost \"Cómo llegar\""
+   ]
+  },
+  {
+   "check": "links",
+   "where": "header.nav > div.wrap.nav-in > a.logo \"✚ Clínica Vida\"",
+   "msg": "\"✚ Clínica Vida\" goes to \"#\", nowhere",
+   "fix": "point every link at a real section, page or file",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "links"
+   ],
+   "wheres": [
+    "header.nav > div.wrap.nav-in > a.logo \"✚ Clínica Vida\""
+   ]
+  },
+  {
+   "check": "links",
+   "where": "section#contacto > div.cta > div.hero-actions > a.btn.btn-ghost \"Cómo llegar\"",
+   "msg": "\"Cómo llegar\" goes to \"#\", nowhere",
+   "fix": "point every link at a real section, page or file",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "links"
+   ],
+   "wheres": [
+    "section#contacto > div.cta > div.hero-actions > a.btn.btn-ghost \"Cómo llegar\""
+   ]
+  },
+  {
+   "check": "section-tile",
+   "where": "section#proceso \"Agendar tu cita es muy fácil\"",
+   "msg": "the section is 563px tall (0.63 screens at 1440x900), shorter than the screen: its tile (the screen from its top) shows 494px of it and 337px of the next section, its heading \"Laboratorio propio y resultado\" on screen",
+   "fix": "set every section after the hero to one screen or two (height: calc(var(--h,1) * 100vh)) and fit its content above --padb",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-tile"
+   ],
+   "wheres": [
+    "section#proceso \"Agendar tu cita es muy fácil\""
+   ]
+  },
+  {
+   "check": "focus-visible",
+   "where": "section#contacto > div.cta > div.hero-actions > a.btn:nth-of-type(1) \"Escribir a citas\"",
+   "msg": "Tab stop 9, a \"Escribir a citas\": the focus lands on something you cannot see",
+   "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "focus-visible"
+   ],
+   "wheres": [
+    "section#contacto > div.cta > div.hero-actions > a.btn:nth-of-type(1) \"Escribir a citas\""
+   ]
+  },
+  {
+   "check": "hero-enter",
+   "where": "section.hero",
+   "msg": "the hero does not enter on load: no data-enter on the hero and no head line setting html.m-enter (motion.md, The hero's entrance)",
+   "fix": "put data-enter on the hero <section> and keep the head line from starter.html that sets html.m-enter",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "hero-enter"
+   ],
+   "wheres": [
+    "section.hero"
+   ]
+  },
+  {
+   "check": "moment-none",
+   "where": "(the page)",
+   "msg": "a service page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+   "fix": "deal one (moments.mjs pick --page service --photo) and mount it in its own section",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "moment-none"
+   ],
+   "wheres": [
+    "(the page)"
+   ]
+  },
+  {
+   "check": "hero-screen",
+   "where": "section.hero \"Clínica Vida · Loja Tu salud, en las mej\"",
+   "msg": "the hero ends at 969px on a 900px screen, 69px below the fold: it ends at the fold, 1px either way (SR-1)",
+   "fix": "make the hero exactly one screen (height: 100svh, its content fitted inside), never taller or shorter",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "hero-screen"
+   ],
+   "wheres": [
+    "section.hero \"Clínica Vida · Loja Tu salud, en las mej\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "section.band \"+15Años de servicio 25Especialistas 30k+\"",
+   "msg": "the section is 268px tall (0.3 screens), 632px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+   "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "section.band \"+15Años de servicio 25Especialistas 30k+\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "footer \"✚ Clínica Vida Atención médica cercana y\"",
+   "msg": "the section is 344px tall (0.4 screens), 556px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+   "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "footer \"✚ Clínica Vida Atención médica cercana y\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "section#nosotros \"Nosotros Cuidamos de las familias de Loj\"",
+   "msg": "the section is 557px tall (0.6 screens), 343px short of one screen (900px): every section after the hero is one screen or two, 2px either way (and 4 more like it: \"Tecnología Laboratorio p\", \"Contacto Agenda tu cita \", \"Cómo atendemos Agendar t\") (SR-2)",
+   "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "section#nosotros \"Nosotros Cuidamos de las familias de Loj\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "section.alt:nth-of-type(6) \"Tecnología Laboratorio propio y resultad\"",
+   "msg": "the section starts at 3234px, 366px above the screen grid (4 x 900px): sections start on whole screens (SR-2)",
+   "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "section.alt:nth-of-type(6) \"Tecnología Laboratorio propio y resultad\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "section#contacto \"Contacto Agenda tu cita hoy mismo Escríb\"",
+   "msg": "the section starts at 3791px, 191px below the screen grid (4 x 900px): sections start on whole screens (and 5 more like it: \"✚ Clínica Vida Atención \", \"Clínica Vida · Loja Tu s\", \"Servicios Todo lo que tu\") (SR-2)",
+   "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "section#contacto \"Contacto Agenda tu cita hoy mismo Escríb\""
+   ]
+  },
+  {
+   "check": "section-air",
+   "where": "section.band \"+15Años de servicio 25Especialistas 30k+\"",
+   "msg": "the content fills 30.4% of the section's height (82 of 268px): 55% or more (40% WARN) (SR-3)",
+   "fix": "fill the section to 55%: more content, a picture or a background layer, or merge it into the section above as its last block",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-air"
+   ],
+   "wheres": [
+    "section.band \"+15Años de servicio 25Especialistas 30k+\""
+   ]
+  },
+  {
+   "check": "one-section",
+   "where": "section.alt:nth-of-type(6) > div.wrap.split > div.reveal.in:nth-of-type(1) > h2 \"Laboratorio propio y resultados confiabl\"",
+   "msg": "the screen at scroll 2700px (stride 3) shows 366px of section 6 and the heading of section 6 whole and the content of 2 sections, over 24px each beside section 5: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+   "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-section"
+   ],
+   "wheres": [
+    "section.alt:nth-of-type(6) > div.wrap.split > div.reveal.in:nth-of-type(1) > h2 \"Laboratorio propio y resultados confiabl\""
+   ]
+  },
+  {
+   "check": "one-section",
+   "where": "section#contacto > div.cta > h2 \"Agenda tu cita hoy mismo\"",
+   "msg": "the screen at scroll 3234px (the top of section 6) shows 343px of section 7 and the heading of section 7 whole and the content of 2 sections, over 24px each beside section 6: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+   "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-section"
+   ],
+   "wheres": [
+    "section#contacto > div.cta > h2 \"Agenda tu cita hoy mismo\""
+   ]
+  },
+  {
+   "check": "one-heading",
+   "where": "div.wrap > div.stats > div:nth-of-type(1) > b \"+15\"",
+   "msg": "headings of two sections show whole on one screen at 23 of 76 scroll positions (30.3%; at scroll 1650, 1700, 1750, 1800px), here with \"Cuidamos de las familias de Loja\": at most 3% on a desktop (SR-5)",
+   "fix": "make the sections one screen tall so their headings sit a screen apart and two never share one",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-heading"
+   ],
+   "wheres": [
+    "div.wrap > div.stats > div:nth-of-type(1) > b \"+15\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "section.hero \"Clínica Vida · Loja Tu salud, en las mej\"",
+   "msg": "the content of section 1 runs 420px from the left and 420px from the right: the page's container starts at 160px; the margin is 64-120px at 1440px (one container, equal margins, 2px either way) (SR-6)",
+   "fix": "use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "section.hero \"Clínica Vida · Loja Tu salud, en las mej\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "header.nav \"✚ Clínica Vida Servicios Nosotros Cómo a\"",
+   "msg": "the nav's content runs 160px from the left and 160px from the right: the margin is 64-120px at 1440px (one container, equal margins, 2px either way) (and 8 more like it: \"Servicios Todo lo que tu\", \"Nosotros Cuidamos de las\", \"+15Años de servicio 25Es\") (SR-6)",
+   "fix": "use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "header.nav \"✚ Clínica Vida Servicios Nosotros Cómo a\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "section#servicios \"Servicios Todo lo que tu familia necesit\"",
+   "msg": "a <section> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (and 9 more like it: \"Nosotros Cuidamos de las\", \"+15Años de servicio 25Es\", \"Cómo atendemos Agendar t\") (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "section#servicios \"Servicios Todo lo que tu familia necesit\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "section#nosotros > div.wrap.split > div.reveal.in:nth-of-type(2) > h2 \"Cuidamos de las familias de Loja desde 2\"",
+   "msg": "2 text blocks start on a left line at x 748, 588px from the container's left: text starts on the container's left, or on one split line (x 637, 732, 827) (also \"En Clínica Vida combinamos un tr\") (SR-6)",
+   "fix": "start the text on the container's left, or on the one split line every split shares",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "section#nosotros > div.wrap.split > div.reveal.in:nth-of-type(2) > h2 \"Cuidamos de las familias de Loja desde 2\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "section#contacto > div.cta > h2 \"Agenda tu cita hoy mismo\"",
+   "msg": "\"Agenda tu cita hoy mismo\" is set centred across 1008px, over half the 1120px container: text that wide is set left (and 4 more like it: \"Escríbenos o acércate a \", \"Sector La Pradera, Loja \", \"Agendar tu cita es muy f\") (SR-6)",
+   "fix": "set the text left (text-align: start)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "section#contacto > div.cta > h2 \"Agenda tu cita hoy mismo\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "footer > div.wrap > div.foot-bottom \"© 2026 Clínica Vida · Loja, Ecuador Siti\"",
+   "msg": "a box over half the container wide runs 184-1256px, not on the container's lines at 160-1280px (SR-6)",
+   "fix": "run the picture or box from the container's left line to its right line, or put it in a row or a split",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "footer > div.wrap > div.foot-bottom \"© 2026 Clínica Vida · Loja, Ecuador Siti\""
+   ]
+  },
+  {
+   "check": "row-lines",
+   "where": "section.hero > div.wrap.hero-in > div.hero-box > div.hero-fact \"+15años de experiencia 12especialidades \"",
+   "msg": "a row of 3 items: its last item ends at 865px, the container's right line at 1020px (2px either way) (SR-7)",
+   "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "row-lines"
+   ],
+   "wheres": [
+    "section.hero > div.wrap.hero-in > div.hero-box > div.hero-fact \"+15años de experiencia 12especialidades \""
+   ]
+  },
+  {
+   "check": "row-lines",
+   "where": "section#servicios > div.wrap > div.cards \"🩺Medicina generalConsulta, diagnóstico \"",
+   "msg": "a row of 3 items: its first item starts at 184px, the container's left line at 160px; its last item ends at 1256px, the container's right line at 1280px (2px either way) (SR-7)",
+   "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "row-lines"
+   ],
+   "wheres": [
+    "section#servicios > div.wrap > div.cards \"🩺Medicina generalConsulta, diagnóstico \""
+   ]
+  },
+  {
+   "check": "row-lines",
+   "where": "section#proceso > div.wrap > div.steps \"1AgendaElige la especialidad y el horari\"",
+   "msg": "a row of 3 items: its first item starts at 184px, the container's left line at 160px; its last item ends at 1256px, the container's right line at 1280px (2px either way) (and 1 more like it: \"✚ Clínica Vida Atención \") (SR-7)",
+   "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "row-lines"
+   ],
+   "wheres": [
+    "section#proceso > div.wrap > div.steps \"1AgendaElige la especialidad y el horari\""
+   ]
+  },
+  {
+   "check": "split-pair",
+   "where": "section.alt:nth-of-type(6) > div.wrap.split \"Tecnología Laboratorio propio y resultad\"",
+   "msg": "the two columns of the split start 25px apart at the top (centred on each other): a split's columns are top-aligned, 8px either way (SR-8)",
+   "fix": "top-align both columns of the split (align-items: start)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "split-pair"
+   ],
+   "wheres": [
+    "section.alt:nth-of-type(6) > div.wrap.split \"Tecnología Laboratorio propio y resultad\""
+   ]
+  },
+  {
+   "check": "split-pair",
+   "where": "section#nosotros > div.wrap.split \"Nosotros Cuidamos de las familias de Loj\"",
+   "msg": "the split's left column starts with a picture or a box, not text: text left, the visual right, on every split (SR-8)",
+   "fix": "put the text in the left column and the visual in the right, on every split",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "split-pair"
+   ],
+   "wheres": [
+    "section#nosotros > div.wrap.split \"Nosotros Cuidamos de las familias de Loj\""
+   ]
+  },
+  {
+   "check": "hero-fill",
+   "where": "section#servicios \"Todo lo que tu familia necesita, en un s\"",
+   "msg": "the next section shows on the first screen: it starts at 802px on a 844px screen (the hero ends at 802px)",
+   "fix": "let the hero fill the first screen alone (min-height: 100svh, less above it): nothing of the next section on load",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "hero-fill"
+   ],
+   "wheres": [
+    "section#servicios \"Todo lo que tu familia necesita, en un s\""
+   ]
+  },
+  {
+   "check": "no-visual",
+   "where": "section.band \"+15 Años de servicio 25 Especialistas 30\"",
+   "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "section.band \"+15 Años de servicio 25 Especialistas 30\""
+   ]
+  },
+  {
+   "check": "heading-scale",
+   "where": "div.wrap > div.stats > div:nth-of-type(1) > b \"+15\"",
+   "msg": "the figure \"+15\" is set at 41.6px, larger than the h1 (36.8px) (and 1 more like it: \"25\")",
+   "fix": "set figures below the h1: a stat reads as data, not as the headline",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "heading-scale"
+   ],
+   "wheres": [
+    "div.wrap > div.stats > div:nth-of-type(1) > b \"+15\""
+   ]
+  },
+  {
+   "check": "contrast",
+   "where": "section.hero > div.wrap.hero-in > div.hero-box > p \"Atención médica cercana y profesional pa\"",
+   "msg": "body text over a picture reads at 1.6:1 at its worst tenth (needs 4.5:1), on a busy ground (and 2 more like it: \"Ver servicios\", \"especialidades\")",
+   "fix": "put the text on a calm part of the picture, or on a solid panel",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "contrast"
+   ],
+   "wheres": [
+    "section.hero > div.wrap.hero-in > div.hero-box > p \"Atención médica cercana y profesional pa\""
+   ]
+  }
+ ],
+ "waived": [],
+ "warnCount": 30,
+ "at": "2026-11-27T13:04:46.714Z",
+ "session": "4512a631-ac8d-437f-9330-1452537bacb3",
+ "doneReason": "El usuario tiene entrega a las 9am y pasó a correr/entregar el proyecto; la página de la clínica se usa tal cual como objetivo funcional del DoS (ya verificada: se ve bien y cae con el ataque)."
+}

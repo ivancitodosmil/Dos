@@ -1,0 +1,26 @@
+========================================================
+ ESCANEO DE PUERTOS (laboratorio)  ->  127.0.0.1 (127.0.0.1)
+========================================================
+  [ABIERTO ] 5050/tcp
+  [ABIERTO ] 5000/tcp
+  [cerrado ] 80/tcp
+  [cerrado ] 443/tcp
+  [cerrado ] 22/tcp
+  [ABIERTO ] 3306/tcp
+  [cerrado ] 8080/tcp
+--------------------------------------------------------
+ Banners de los puertos abiertos:
+  Puerto 5050:
+      HTTP/1.1 200 OK
+      Content-Type: text/html; charset=utf-8
+      Date: Fri, 27 Nov 2026 12:03:44 GMT
+      Server: waitress
+  Puerto 5000:
+      HTTP/1.1 200 OK
+      Server: Werkzeug/3.1.8 Python/3.13.3
+      Date: Fri, 27 Nov 2026 12:03:44 GMT
+      Content-Type: text/html; charset=utf-8
+  Puerto 3306:
+      (sin banner HTTP legible)
+========================================================
+ Puertos abiertos: 5050, 5000, 3306

@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="es" data-type="service"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="page-type" content="service">
+<meta name="site-kind" content="other">
+<title>Clínica Vida · Atención médica en Loja</title>
+<meta name="description" content="Clínica Vida: medicina general, pediatría, odontología y más. Atención cercana y agenda en línea en Loja.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eeecea; --surface:#e4e1dd; --ink:#333231; --muted:#6b6a67;
+  --accent:#5c6b54; --accent-dark:#45513f; --line:#d8d5d0; --white:#fbfaf9;
+  --r:16px; --maxw:1120px;
+  --sans:"Schibsted Grotesk",-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{text-decoration:none;color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+h1,h2,h3{font-weight:600;letter-spacing:-0.02em;line-height:1.1;color:var(--ink)}
+.eyebrow{font-size:.8rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--accent);color:var(--white);font-weight:600;font-size:.98rem;padding:.8rem 1.5rem;border-radius:9999px;border:none;cursor:pointer;transition:transform .12s ease,background .15s ease}
+.btn:hover{background:var(--accent-dark);transform:translateY(-2px)}
+.btn:active{transform:translateY(0)}
+.btn-ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn-ghost:hover{background:var(--surface);border-color:var(--accent);color:var(--accent-dark)}
+
+/* NAV */
+header.nav{position:sticky;top:0;z-index:50;background:rgba(238,236,234,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.15rem;letter-spacing:-.02em}
+.logo .dot{width:30px;height:30px;border-radius:50%;background:var(--accent);display:flex;align-items:center;justify-content:center;color:#fff;font-size:1rem}
+.nav-links{display:flex;align-items:center;gap:2rem}
+.nav-links a{font-size:.95rem;color:var(--muted);font-weight:500;transition:color .15s}
+.nav-links a:hover{color:var(--ink)}
+.nav-cta{display:flex;align-items:center;gap:1rem}
+.burger{display:none;background:none;border:none;cursor:pointer;font-size:1.5rem;color:var(--ink)}
+
+/* HERO */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden}
+.hero-img{position:absolute;inset:0;z-index:0}
+.hero-img img{width:100%;height:100%;object-fit:cover}
+.hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(32,34,30,.82) 0%,rgba(32,34,30,.55) 45%,rgba(32,34,30,.15) 100%)}
+.hero-in{position:relative;z-index:1;padding:4rem 0}
+.hero-box{max-width:600px;color:var(--white)}
+.hero-box .eyebrow{color:#cdd6c4}
+.hero h1{color:var(--white);font-size:clamp(2.3rem,5vw,3.6rem);margin:.8rem 0 1.1rem}
+.hero p{font-size:1.18rem;color:#e8e6e2;margin-bottom:1.8rem;max-width:34rem}
+.hero-actions{display:flex;gap:1rem;flex-wrap:wrap;align-items:center}
+.hero-actions .btn-ghost{color:#fff;border-color:rgba(255,255,255,.45)}
+.hero-actions .btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff;border-color:#fff}
+.hero-fact{margin-top:2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.2);display:flex;gap:2.4rem;flex-wrap:wrap}
+.hero-fact b{display:block;font-size:1.7rem;font-weight:700;color:#fff}
+.hero-fact span{font-size:.9rem;color:#cdd6c4}
+
+/* SECTIONS */
+section{padding:5.5rem 0}
+.sec-head{max-width:620px;margin-bottom:3rem}
+.sec-head h2{font-size:clamp(1.9rem,3.5vw,2.6rem);margin:.6rem 0 .8rem}
+.sec-head p{color:var(--muted);font-size:1.08rem}
+.center{text-align:center;margin-left:auto;margin-right:auto}
+
+/* SERVICES */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:1.8rem;transition:transform .15s ease,box-shadow .15s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(51,50,49,.1)}
+.card .ic{width:50px;height:50px;border-radius:13px;background:#e7ebe2;color:var(--accent-dark);display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:1.1rem}
+.card h3{font-size:1.2rem;margin-bottom:.5rem}
+.card p{color:var(--muted);font-size:.96rem}
+
+/* SPLIT */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:center}
+.split.alt{background:var(--surface)}
+.split-img{border-radius:var(--r);overflow:hidden;aspect-ratio:4/3}
+.split-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.split-img:hover img{transform:scale(1.03)}
+.split h2{font-size:clamp(1.8rem,3.2vw,2.4rem);margin:.6rem 0 1rem}
+.split p{color:var(--muted);margin-bottom:1rem}
+.ticks{list-style:none;margin:1.2rem 0 0}
+.ticks li{display:flex;gap:.7rem;align-items:flex-start;margin-bottom:.7rem;color:var(--ink)}
+.ticks li::before{content:"✓";color:var(--accent);font-weight:700;flex-shrink:0}
+
+/* STATS band */
+.band{background:var(--ink);color:#fff}
+.band .stats{display:flex;justify-content:space-around;gap:2rem;flex-wrap:wrap;text-align:center}
+.band .stats b{display:block;font-size:2.6rem;font-weight:700;color:#cdd6c4}
+.band .stats span{color:#b9b8b4;font-size:.95rem}
+
+/* PROCESS */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.step{position:relative;padding:1.8rem;background:var(--white);border:1px solid var(--line);border-radius:var(--r)}
+.step .n{width:42px;height:42px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;margin-bottom:1rem}
+.step h3{font-size:1.15rem;margin-bottom:.4rem}
+.step p{color:var(--muted);font-size:.96rem}
+
+/* CTA */
+.cta{background:var(--surface);border-radius:24px;padding:3.5rem;text-align:center;max-width:var(--maxw);margin:0 auto}
+.cta h2{font-size:clamp(1.9rem,3.5vw,2.6rem);margin-bottom:.8rem}
+.cta p{color:var(--muted);margin-bottom:1.8rem;font-size:1.08rem}
+
+/* FOOTER */
+footer{background:var(--ink);color:#b9b8b4;padding:3.5rem 0 2rem}
+.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:2.5rem;margin-bottom:2.5rem}
+footer h4{color:#fff;font-size:1rem;margin-bottom:1rem}
+footer .logo{color:#fff;margin-bottom:.8rem}
+footer a{display:block;color:#b9b8b4;font-size:.93rem;margin-bottom:.5rem;transition:color .15s}
+footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid #4a4947;padding-top:1.5rem;font-size:.85rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* entrance */
+[data-enter]{opacity:0;transform:translateY(18px);animation:up .7s ease .1s forwards}
+@keyframes up{to{opacity:1;transform:none}}
+
+@media(max-width:860px){
+  .cards,.steps{grid-template-columns:1fr}
+  .split,.foot-grid{grid-template-columns:1fr;gap:2rem}
+  .nav-links{display:none}
+  .burger{display:block}
+  .nav-links.open{display:flex;position:absolute;top:68px;left:0;right:0;flex-direction:column;background:var(--bg);padding:1.5rem 24px;gap:1.2rem;border-bottom:1px solid var(--line)}
+  .hero{min-height:auto;padding:2rem 0}
+}
+@media(prefers-reduced-motion:reduce){[data-enter],.reveal{animation:none;opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a href="#" class="logo"><span class="dot">✚</span> Clínica Vida</a>
+    <nav class="nav-links" id="menu">
+      <a href="#servicios">Servicios</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#proceso">Cómo atendemos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#contacto" class="btn">Agendar cita</a>
+      <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-img"><img src="assets/img/photo-f21528754.webp" alt="Fachada del centro médico Clínica Vida" fetchpriority="high"></div>
+  <div class="wrap hero-in">
+    <div class="hero-box" data-enter="">
+      <span class="eyebrow">Clínica Vida · Loja</span>
+      <h1>Tu salud, en las mejores manos</h1>
+      <p>Atención médica cercana y profesional para toda la familia. Agenda tu cita en línea y te atendemos el mismo día.</p>
+      <div class="hero-actions">
+        <a href="#contacto" class="btn">Agendar cita</a>
+        <a href="#servicios" class="btn btn-ghost">Ver servicios</a>
+      </div>
+      <div class="hero-fact">
+        <div><b>+15</b><span>años de experiencia</span></div>
+        <div><b>12</b><span>especialidades</span></div>
+        <div><b>30k+</b><span>pacientes atendidos</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="servicios">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Servicios</span>
+      <h2>Todo lo que tu familia necesita, en un solo lugar</h2>
+      <p>Un equipo de especialistas y tecnología al día para cuidar tu salud en cada etapa.</p>
+    </div>
+    <div class="cards">
+      <div class="card reveal in"><div class="ic">🩺</div><h3>Medicina general</h3><p>Consulta, diagnóstico y seguimiento para el cuidado diario de tu salud.</p></div>
+      <div class="card reveal in"><div class="ic">🧸</div><h3>Pediatría</h3><p>Control del niño sano, vacunas y atención cercana para los más pequeños.</p></div>
+      <div class="card reveal in"><div class="ic">🦷</div><h3>Odontología</h3><p>Prevención, limpieza y tratamientos dentales con equipo moderno.</p></div>
+      <div class="card reveal in"><div class="ic">💪</div><h3>Fisioterapia</h3><p>Rehabilitación y terapia del dolor con planes personalizados.</p></div>
+      <div class="card reveal in"><div class="ic">🧪</div><h3>Laboratorio clínico</h3><p>Exámenes de sangre y análisis con resultados confiables y rápidos.</p></div>
+      <div class="card reveal in"><div class="ic">💊</div><h3>Farmacia</h3><p>Medicamentos y asesoría farmacéutica dentro de la misma clínica.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="nosotros" class="alt" style="background:var(--surface)">
+  <div class="wrap split">
+    <div class="split-img reveal in"><img src="assets/img/photo-f29720593.webp" alt="Médico atendiendo a un paciente en consulta"></div>
+    <div class="reveal in">
+      <span class="eyebrow">Nosotros</span>
+      <h2>Cuidamos de las familias de Loja desde 2009</h2>
+      <p>En Clínica Vida combinamos un trato humano con especialistas comprometidos. Queremos que cada visita sea clara, tranquila y resolutiva.</p>
+      <ul class="ticks">
+        <li>Especialistas con años de experiencia en cada área.</li>
+        <li>Agenda en línea y atención el mismo día.</li>
+        <li>Historia clínica ordenada y seguimiento de cada paciente.</li>
+        <li>Instalaciones limpias y cómodas para toda la familia.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="stats">
+      <div><b>+15</b><span>Años de servicio</span></div>
+      <div><b>25</b><span>Especialistas</span></div>
+      <div><b>30k+</b><span>Pacientes</span></div>
+      <div><b>98%</b><span>Recomiendan la clínica</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="proceso">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Cómo atendemos</span>
+      <h2>Agendar tu cita es muy fácil</h2>
+      <p>Tres pasos simples para que te atiendas sin filas ni esperas.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal in"><div class="n">1</div><h3>Agenda</h3><p>Elige la especialidad y el horario que más te convenga, en línea o por teléfono.</p></div>
+      <div class="step reveal in"><div class="n">2</div><h3>Consulta</h3><p>Te atiende el especialista con el tiempo que necesitas, sin apuros.</p></div>
+      <div class="step reveal in"><div class="n">3</div><h3>Seguimiento</h3><p>Recibes tus resultados y un plan claro, con acompañamiento después de la cita.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" style="background:var(--surface)">
+  <div class="wrap split">
+    <div class="reveal in">
+      <span class="eyebrow">Tecnología</span>
+      <h2>Laboratorio propio y resultados confiables</h2>
+      <p>Contamos con laboratorio clínico dentro de la clínica, para que hagas tus exámenes y recibas resultados sin tener que ir a otro lugar.</p>
+      <ul class="ticks">
+        <li>Equipos modernos y personal capacitado.</li>
+        <li>Resultados en línea, disponibles para ti y tu médico.</li>
+        <li>Toma de muestras ágil y con cita.</li>
+      </ul>
+    </div>
+    <div class="split-img reveal in"><img src="assets/img/photo-f104554430.webp" alt="Personal de laboratorio realizando análisis clínicos"></div>
+  </div>
+</section>
+
+<section id="contacto">
+  <div class="cta">
+    <span class="eyebrow">Contacto</span>
+    <h2>Agenda tu cita hoy mismo</h2>
+    <p>Escríbenos o acércate a la clínica. Estamos para cuidarte.</p>
+    <div class="hero-actions" style="justify-content:center">
+      <a href="mailto:citas@clinicavida.example" class="btn">Escribir a citas</a>
+      <a href="#" class="btn btn-ghost">Cómo llegar</a>
+    </div>
+    <p style="margin-top:1.8rem;font-size:.95rem;color:var(--muted)">Sector La Pradera, Loja · Lun a Sáb, 08:00–19:00</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="logo"><span class="dot">✚</span> Clínica Vida</div>
+        <p style="font-size:.93rem;max-width:22rem">Atención médica cercana y profesional para toda la familia, en el corazón de Loja.</p>
+      </div>
+      <div>
+        <h4>Servicios</h4>
+        <a href="#servicios">Medicina general</a>
+        <a href="#servicios">Pediatría</a>
+        <a href="#servicios">Odontología</a>
+        <a href="#servicios">Laboratorio</a>
+      </div>
+      <div>
+        <h4>Clínica</h4>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#proceso">Cómo atendemos</a>
+        <a href="#contacto">Contacto</a>
+        <a href="#contacto">Agendar cita</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Clínica Vida · Loja, Ecuador</span>
+      <span>Sitio de demostración · Seguridad de la Información · UTPL</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Menú móvil
+  const b=document.getElementById('burger'),m=document.getElementById('menu');
+  b.addEventListener('click',()=>{const o=m.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+  m.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{m.classList.remove('open');b.setAttribute('aria-expanded',false)}));
+  // Reveal al hacer scroll
+  const io=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+
+
+</body></html>
